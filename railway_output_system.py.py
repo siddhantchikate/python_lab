@@ -278,7 +278,7 @@ print("Railway Zone:", zone)
 
 print("Coach Number:", coach)
 
-print("Ticket Number:", ticket_number)'''
+print("Ticket Number:", ticket_number)
 
 #lab 8
 passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
@@ -304,7 +304,51 @@ print(passengers)
 removed_passenger = passengers.pop(2)
 print(passengers)
 print("\nUpdated Reservation List:")
-print(passengers)
+print(passengers)'''
+
+#lab9
+dictionary_name = {
+    "key1": value1,
+    "key2": value2
+}
+
+
+train = {
+    "Train_Number": 12951,
+    "Train_Name": "Mumbai Rajdhani Express",
+    "Source": "Mumbai",
+    "Destination": "Delhi",
+    "Available_Seats": 120
+}
+print("Train Information:")
+print(train)
+
+print("\nTrain Number:", train["Train_Number"])
+print("Train Name:", train["Train_Name"])
+print("Source Station:", train["Source"])
+print("Destination Station:", train["Destination"])
+print("Available Seats:", train["Available_Seats"])
+train = {
+    "Train_Number": 12951,
+    "Train_Name": "Mumbai Rajdhani Express",
+    "Available_Seats": 120
+}
+print(train)
+
+print("Train Name:", train["Train_Name"])
+print("Available Seats:", train["Available_Seats"])
+
+train["Available_Seats"] = 95
+print(train)
+
+train.update({"Platform": 4})
+print(train)
+train.pop("Platform")
+print(train)
+
+print("\nUpdated Train Record:")
+print(train)
+
 
 
     
